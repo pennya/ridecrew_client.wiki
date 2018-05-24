@@ -5,11 +5,13 @@
 ### A
 - Adapter
 - AWS api
+- AndroidJUnitRunner
 ### B
 ### C
 - CardView
 ### D
 ### E
+- Espresso
 ### F
 - Facebook api
 - FloatingActionButton
