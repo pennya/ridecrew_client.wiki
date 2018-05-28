@@ -18,6 +18,8 @@ testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
   - ViewMatchers - `Matcher<? super View>` 로 뷰 계층 구조 내에서 뷰를 찾습니다
   - ViewActions - `perform()` 메서드에 전달할 수 있는 `ViewAction` 객체의 collection 입니다.
   - ViewAssertions - `check()` 메서드에 전달할 수 있는 `ViewAssertion` 객체의 collection 입니다. 선택된 뷰의 상태를 표시합니다.
+- `ApdaterView`는 `Adapter`로부터 동적으로 데이터를 로드하는 특별한 위젯입니다. `AdapterView`를 활용할 때는 `onData()`를 사용해야 합니다.
+- 
 
 
 
