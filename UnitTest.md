@@ -1,6 +1,6 @@
 ## Espresso setup
 - build.gradle에 아래 코드 추가
-```xml
+```
 androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
 androidTestImplementation 'com.android.support.test:runner:1.0.2'
 androidTestImplementation 'com.android.support.test:rules:1.0.2'
