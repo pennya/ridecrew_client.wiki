@@ -5,10 +5,20 @@ androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2
 androidTestImplementation 'com.android.support.test:runner:1.0.2'
 androidTestImplementation 'com.android.support.test:rules:1.0.2'
 ```
-`android.defaultConfig` 에 
+`android.defaultConfig` 에 아래 코드 추가
 ```
 testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
 ```
+
+## Espresso 기초
+- UI thread에서 직접 `getView()` 와 `getCurrentActivity()` 를 사용하지 않고 `ViewAction` 와 `ViewAssertion` 의 서브클래스를 구현하여 안전하게 뷰를 조작합니다.
+- Espresso 의 메인 컴포넌트
+  - Espresso - `onView()`, `onData()` 를 통해 뷰와 상호작용하는 진입점
+  - ViewMatchers - `Matcher<? super View> 로 뷰 계층 구조 내에서 뷰를 찾습니다
+  - ViewActions - perform() 메서드에 전달할 수 있는 ViewAction 객체의 collection 입니다.
+  - ViewAssertions - check() 메서드에 전달할 수 있는 ViewAssertion 객체의 collection 입니다. 선택된 뷰의 상태를 표시합니다.
+
+
 
 ## ActivityTestRule
 `ActivityTestRule` 와 `ServiceTestRule` 를 사용하여 `ActivityInstrumentationTestCase2` 와 `ServiceTestCase` 를 더이상 사용하지 않습니다.    
