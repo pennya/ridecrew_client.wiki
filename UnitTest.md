@@ -1,3 +1,11 @@
+## Espresso setup
+- build.gradle에 아래 코드 추가
+```java
+androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
+androidTestImplementation 'com.android.support.test:runner:1.0.2'
+androidTestImplementation 'com.android.support.test:rules:1.0.2'
+```
+
 ## ActivityTestRule
 `ActivityTestRule` 와 `ServiceTestRule` 를 사용하여 `ActivityInstrumentationTestCase2` 와 `ServiceTestCase` 를 더이상 사용하지 않습니다.    
 [JUnit4 rules with Android Test 참고](https://developer.android.com/training/testing/junit-rules)
