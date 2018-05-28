@@ -11,6 +11,7 @@ testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
 ```
 
 ## Espresso 기초
+- [Espresso google doc](https://developer.android.com/training/testing/espresso/)
 - UI thread에서 직접 `getView()` 와 `getCurrentActivity()` 를 사용하지 않고 `ViewAction` 와 `ViewAssertion` 의 서브클래스를 구현하여 안전하게 뷰를 조작합니다.
 - Espresso 의 메인 컴포넌트
   - Espresso - `onView()`, `onData()` 를 통해 뷰와 상호작용하는 진입점
