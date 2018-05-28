@@ -34,4 +34,4 @@ public class LoginEspressoTest {
 
 }
 ```
-- 
+- `TextInputLayout` 안에 `EditText` 가 들어있어서 `click()` 를 수행한 후 `typeText("text")` 를 수행합니다.
