@@ -1,5 +1,6 @@
 ## ActivityTestRule
-`ActivityTestRule` 와 `ServiceTestRule` 를 사용하여 `ActivityInstrumentationTestCase2` 와 `ServiceTestCase` 를 더이상 사용하지 않습니다.    [JUnit4 rules with Android Test 참고](https://developer.android.com/training/testing/junit-rules)
+`ActivityTestRule` 와 `ServiceTestRule` 를 사용하여 `ActivityInstrumentationTestCase2` 와 `ServiceTestCase` 를 더이상 사용하지 않습니다.    
+[JUnit4 rules with Android Test 참고](https://developer.android.com/training/testing/junit-rules)
 
 ## JUnit + Espresso
 ```java
