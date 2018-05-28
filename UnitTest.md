@@ -5,6 +5,10 @@ androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2
 androidTestImplementation 'com.android.support.test:runner:1.0.2'
 androidTestImplementation 'com.android.support.test:rules:1.0.2'
 ```
+`android.defaultConfig` 에 
+```
+testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+```
 
 ## ActivityTestRule
 `ActivityTestRule` 와 `ServiceTestRule` 를 사용하여 `ActivityInstrumentationTestCase2` 와 `ServiceTestCase` 를 더이상 사용하지 않습니다.    
