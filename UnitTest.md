@@ -82,7 +82,40 @@ public class SignUpEspressoTest {
 
         Espresso.onData(is(array[0]))
                 .check(matches(withText("남자")));
+
+        Espresso.onView(withId(R.id.edt_activity_sign_up_nickname))
+                .perform(
+                        ViewActions.click(),
+                        ViewActions.typeText("KIM"),
+                        closeSoftKeyboard()
+                );
+
+        Espresso.onView(withId(R.id.edt_activity_sign_up_email))
+                .perform(
+                        ViewActions.click(),
+                        ViewActions.typeText("r011@naver.com"),
+                        closeSoftKeyboard()
+                );
+
+        Espresso.onView(withId(R.id.edt_activity_sign_up_password))
+                .perform(
+                        ViewActions.click(),
+                        ViewActions.typeText("1"),
+                        closeSoftKeyboard()
+                );
+
+        Espresso.onView(withId(R.id.edt_activity_sign_up_password_check))
+                .perform(
+                        ViewActions.click(),
+                        ViewActions.typeText("1"),
+                        closeSoftKeyboard()
+                );
+
+        Espresso.onView(withId(R.id.btn_activity_sign_up_submit))
+                .perform(ViewActions.click());
+
     }
 
 }
 ```
+- EditText에서 `perform()` 은 focus를 잡기위해 click를 실행하고, text를 입력해준 뒤, 소프트웨어 키보드를 내려준다.
